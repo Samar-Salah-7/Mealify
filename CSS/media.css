@@ -1,0 +1,145 @@
+@media screen and (max-width: 1300px) {
+  /* body {
+    background-color: aqua;
+  } */
+  .nav-bar {
+    position: static;
+  }
+  .section-nav,
+  .section-nav ul {
+    flex-direction: column;
+  }
+  .section-nav > div {
+    flex-basis: 20%;
+    margin-bottom: 1%;
+  }
+  .section-nav ul li {
+    margin-bottom: 10%;
+  }
+}
+@media screen and (max-width: 980px) {
+  .section-home {
+    /* display: ; */
+    flex-direction: column;
+
+    justify-content: center;
+    text-align: center;
+  }
+  .for-home {
+    /* flex-basis: 100%; */
+    width: 100%;
+    order: 2;
+    margin-bottom: 3%;
+  }
+  .section-home .img {
+    order: 1;
+  }
+  .buttons-header {
+    justify-content: center;
+    column-gap: 7%;
+  }
+
+  .our-chefs-cards .chef {
+    width: 47%;
+    margin-bottom: 5%;
+  }
+  /******************************/
+  .gallery-photos {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(15, 1fr);
+    gap: 10px;
+    grid-template-areas:
+      "photo-1 photo-3 "
+      "photo-1 photo-3 "
+      "photo-1 photo-3 "
+      "photo-5 photo-3 "
+      "photo-5 photo-3 "
+      "photo-5 photo-3 "
+      "photo-2 photo-3 "
+      "photo-2 photo-6 "
+      "photo-2 photo-6 "
+      "photo-2 photo-6"
+      "photo-2 photo-7"
+      "photo-2 photo-7"
+      "photo-4 photo-7"
+      "photo-4 . "
+      "photo-4 .";
+  }
+
+  /**********************/
+  form .inputs-flex {
+    flex-direction: column;
+    row-gap: 10px;
+  }
+  form .inputs-flex input {
+    width: 100%;
+  }
+  .section-footer {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+  .section-footer .footer-details {
+    order: 1;
+    width: 48%;
+    /* margin: 3% 2%; */
+  }
+  .section-footer .detail-2 {
+    margin-top: 1%;
+    order: 2;
+  }
+}
+@media screen and (max-width: 800px) {
+  .our-chefs-cards .chef {
+    width: 80%;
+    margin-bottom: 5%;
+  }
+
+  .gallery-photos {
+    grid-template-columns: repeat(1, 1fr);
+
+    gap: 10px;
+    grid-template-areas:
+      "photo-1"
+      "photo-1"
+      "photo-1"
+      "photo-5"
+      "photo-5"
+      "photo-5"
+      "photo-2"
+      "photo-2"
+      "photo-2"
+      "photo-2"
+      "photo-2"
+      "photo-2"
+      "photo-4"
+      "photo-4"
+      "photo-4"
+      "photo-3"
+      "photo-3"
+      "photo-3"
+      "photo-6"
+      "photo-6"
+      "photo-6"
+      "photo-7"
+      "photo-7"
+      "photo-7";
+  }
+  .about-contact {
+    justify-content: center;
+  }
+  .about-contact > div {
+    width: 100%;
+  }
+  .section-footer .footer-details {
+    margin-bottom: 2%;
+
+    width: 100%;
+  }
+  .section-footer .detail-2 {
+    order: 1;
+  }
+  .section-footer .footer-details .detail-3 {
+    order: 3;
+  }
+}

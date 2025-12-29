@@ -1,0 +1,139 @@
+.section-nav .mode .theme-input:checked ~ .theme-light .in-light {
+  display: none;
+}
+.section-nav .mode .theme-input:checked ~ .theme-dark .in-dark {
+  display: block;
+  color: #ffffff;
+}
+:root:has(.theme-input:checked) body {
+  background-color: #202020;
+}
+
+/*****/
+:root:has(.theme-input:checked) .logo h2::after {
+  color: #c17e1f;
+}
+:root:has(.theme-input:checked) .nav-bar {
+  background-color: #171717;
+}
+:root:has(.theme-input:checked) .nav-bar .logo h2 {
+  color: #fcfcfc;
+}
+:root:has(.theme-input:checked) .section-nav ul a::before {
+  background-color: #c17e1f;
+}
+/*************/
+:root:has(.theme-input:checked)
+  body:has(#home:target)
+  .section-nav
+  ul
+  a[href="#home"],
+:root:has(.theme-input:checked)
+  body:has(#chefs:target)
+  .section-nav
+  ul
+  a[href="#chefs"],
+:root:has(.theme-input:checked)
+  body:has(#gallery:target)
+  .section-nav
+  ul
+  a[href="#gallery"],
+:root:has(.theme-input:checked)
+  body:has(#contact:target)
+  .section-nav
+  ul
+  a[href="#contact"] {
+  color: #fcfcfc;
+}
+/*****************************************************************************************/
+:root:has(.theme-input:checked) .header-container,
+:root:has(.theme-input:checked) .gallery-container {
+  background-color: #252525;
+}
+:root:has(.theme-input:checked) .header-container h2,
+:root:has(.theme-input:checked) .header-container .watch-vid a {
+  color: #ffffff;
+}
+:root:has(.theme-input:checked) .header-container .watch-vid a:hover {
+  color: #ca9242;
+}
+:root:has(.theme-input:checked) .buttons-header .btn a .icon-vid {
+  background: linear-gradient(to right, #c17e1f 0 50%, transparent 50% 100%);
+}
+:root:has(.theme-input:checked) .buttons-header .btn a .icon-vid::before {
+  background-color: #171717;
+}
+:root:has(.theme-input:checked) .buttons-header .booking-table a,
+:root:has(.theme-input:checked) .buttons-header .booking-table {
+  color: #171717;
+}
+:root:has(.theme-input:checked) .buttons-header .booking-table {
+  background-color: #c17e1f;
+}
+:root:has(.theme-input:checked) .buttons-header .booking-table:hover {
+  background-color: #ca9242;
+}
+/**********************************************************************************/
+:root:has(.theme-input:checked) .title-section p {
+  color: #ffffff;
+}
+:root:has(.theme-input:checked) .title-section p span {
+  color: #c17e1f;
+}
+:root:has(.theme-input:checked) .chef {
+  background-color: #171717;
+  box-shadow: -1px 3px 10px rgba(36, 36, 36, 0.39);
+}
+:root:has(.theme-input:checked) .chef .img::before {
+  background-image: url(../Images/team-shape-dark.svg);
+}
+:root:has(.theme-input:checked) .chef .about-chef h3 {
+  color: #fcfcfc;
+}
+/****************************************************************************************/
+
+:root:has(.theme-input:checked) .about-contact > div {
+  background-color: #171717;
+}
+:root:has(.theme-input:checked) .about-contact div p,
+:root:has(.theme-input:checked) .about-contact div a {
+  color: #ffffff;
+}
+:root:has(.theme-input:checked) .about-contact div.icon,
+:root:has(.theme-input:checked) form button {
+  background-color: #c17e1f;
+}
+:root:has(.theme-input:checked) form button:hover {
+  background-color: #ca9242;
+}
+:root:has(.theme-input:checked) .about-contact div.icon i,
+:root:has(.theme-input:checked) form button a {
+  color: #171717;
+}
+:root:has(.theme-input:checked) form {
+  background-color: #171717;
+}
+:root:has(.theme-input:checked) form input,
+:root:has(.theme-input:checked) form textarea {
+  background-color: #252525;
+  border-color: #202020;
+}
+:root:has(.theme-input:checked) form input:focus,
+:root:has(.theme-input:checked) form textarea:focus {
+  border-color: #c17e1f;
+}
+/***************************************************************************/
+
+:root:has(.theme-input:checked) .footer-details button {
+  background-color: #c17e1f;
+}
+:root:has(.theme-input:checked) .footer-details button:hover {
+  background-color: #ca9242;
+}
+:root:has(.theme-input:checked) .footer-details button a,
+:root:has(.theme-input:checked) .footer-details button i {
+  color: #171717;
+}
+:root:has(.theme-input:checked) .detail-3 i {
+  color: #c17e1f;
+}
